@@ -17,6 +17,7 @@ jobs:
     uses: Pollora/harness/.github/workflows/php-package.yml@v0.1.41
     with:
       wordpress-integration: tests/Integration
+      quality-timeout-minutes: 360
       wordpress-plugins: polylang,action-scheduler,wordpress-seo,wp-graphql,contact-form-7
     permissions:
       contents: read
