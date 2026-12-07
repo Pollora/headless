@@ -14,7 +14,7 @@ permissions: {}
 
 jobs:
   harness:
-    uses: Pollora/harness/.github/workflows/php-package.yml@v0.1.44
+    uses: Pollora/harness/.github/workflows/php-package.yml@v0.1.45
     with:
       wordpress-integration: tests/Integration
       quality-timeout-minutes: 360
